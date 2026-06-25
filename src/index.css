@@ -1,1 +1,70 @@
 @import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+
+  /* Brand navy — logo primary (#1a476b) */
+  --color-navy-50: #eff6fa;
+  --color-navy-100: #d9eaf4;
+  --color-navy-200: #b3d5e9;
+  --color-navy-300: #7eb8d9;
+  --color-navy-400: #4a96be;
+  --color-navy-500: #2d7aa8;
+  --color-navy-600: #246389;
+  --color-navy-700: #1f5573;
+  --color-navy-800: #1a476b;
+  --color-navy-900: #153a59;
+  --color-navy-950: #0f2d47;
+
+  /* Brand green — clean & trustworthy accent */
+  --color-brand-50: #edf7f3;
+  --color-brand-100: #d4ede4;
+  --color-brand-200: #a8dbc9;
+  --color-brand-300: #72c4a8;
+  --color-brand-400: #45a88a;
+  --color-brand-500: #2d8a6e;
+  --color-brand-600: #237058;
+  --color-brand-700: #1d5a47;
+  --color-brand-800: #184839;
+  --color-brand-900: #133b2f;
+
+  /* Dark surfaces */
+  --color-surface-800: #1a2f3f;
+  --color-surface-900: #122230;
+  --color-surface-950: #0c1824;
+
+  /* Sparkle blue — logo accent (#90c2e7) */
+  --color-orange-100: #e3f2fa;
+  --color-orange-300: #b8daf2;
+  --color-orange-400: #a8d4f0;
+  --color-orange-500: #90c2e7;
+  --color-orange-600: #6baed6;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  @apply font-sans text-slate-700 antialiased;
+  overflow-x: hidden;
+}
+
+@layer components {
+  .surface-dark {
+    background-color: var(--color-surface-900);
+    background-image:
+      radial-gradient(ellipse 80% 50% at 50% -20%, rgba(26, 71, 107, 0.2), transparent),
+      radial-gradient(ellipse 60% 40% at 100% 50%, rgba(45, 138, 110, 0.08), transparent),
+      linear-gradient(180deg, var(--color-surface-900) 0%, var(--color-surface-950) 100%);
+  }
+
+  .surface-dark-grid {
+    background-image:
+      linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+    background-size: 48px 48px;
+  }
+}
